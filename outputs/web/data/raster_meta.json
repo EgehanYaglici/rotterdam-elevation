@@ -1,0 +1,18 @@
+{
+  "bounds": [
+    [
+      4.442956472497058,
+      51.89072342907533
+    ],
+    [
+      4.5003481649821095,
+      51.927125582598286
+    ]
+  ],
+  "dtm_range": "-1.0 to 4.7 m",
+  "dsm_range": "-1.0 to 147.1 m",
+  "ndsm_range": "0 to 145.1 m",
+  "resolution": "0.5m (source), ~5m (display)",
+  "crs": "EPSG:28992 (Amersfoort / RD New)",
+  "source": "AHN (demonstration)"
+}
